@@ -1,0 +1,71 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DeskPro — Login Funcionário</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="~/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand">
+        <img src="images/logodesk.png" alt="DeskPro" class="logo">
+      </div>
+      <div class="search-login">
+        <div class="search">
+          <input type="search" placeholder="Buscar..." aria-label="buscar">
+          <button class="search-btn" aria-label="buscar">🔍</button>
+        </div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/Home/Index">Home</a></li>
+        <li><a href="#">Documentação</a></li>
+        <li><a href="#">Quem somos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-card">
+      <h2>Login Funcionário</h2>
+      <form id="staffLoginForm">
+        <label for="email">E-mail</label>
+        <input id="email" type="email" required>
+        <label for="password">Senha</label>
+        <input id="password" type="password" required>
+        <button type="submit" class="btn">Entrar</button>
+        <p id="loginError" class="error" style="display:none;"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      © <span id="year"></span> DeskPro Systems
+    </div>
+  </footer>
+
+  <script src="~/js/auth_funcionario.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('staffLoginForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const email = document.getElementById('email').value.trim();
+      const password = document.getElementById('password').value;
+      const res = DeskProStaffAuth.login(email, password);
+      const err = document.getElementById('loginError');
+      if (res.success) {
+        window.location.href = '/Funcionario/PainelFuncionario';
+      } else {
+        err.style.display = 'block';
+        err.textContent = res.message;
+      }
+    });
+  </script>
+</body>
+</html>

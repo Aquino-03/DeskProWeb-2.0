@@ -1,0 +1,519 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/DeskProDB/True/SqlTable/dbo.Usuarios.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\funcionario\\perfilfuncionario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\funcionario\\perfilfuncionario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\controllers\\funcionariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\controllers\\funcionariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\models\\atualizarperfilmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\models\\atualizarperfilmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\controllers\\chamadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\controllers\\chamadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\chamado\\meuschamados.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\chamado\\meuschamados.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\funcionario\\painelfuncionario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\funcionario\\painelfuncionario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\models\\chamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\models\\chamado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Migrations\\20251124004442_AdicionarResolucao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DeskProWeb\\Migrations\\20251124004442_AdicionarResolucao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\acesso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\acesso\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\wwwroot\\js\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\chamado\\iaassistente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\chamado\\iaassistente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\chamado\\abrirchamado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\chamado\\abrirchamado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\models\\chamadoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\models\\chamadoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Migrations\\20251123225338_AdicionarTabelaChamados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DeskProWeb\\Migrations\\20251123225338_AdicionarTabelaChamados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\models\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\models\\contexto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\acesso\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\acesso\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\models\\loginmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\controllers\\acessocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\controllers\\acessocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\wwwroot\\js\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\wwwroot\\js\\auth.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\models\\registromodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\models\\registromodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\migrations\\20251123220611_criacaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\migrations\\20251123220611_criacaoinicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\deskproweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\deskproweb.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\acesso\\loginfuncionario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\acesso\\loginfuncionario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\home\\politica.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\home\\politica.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|c:\\users\\deaqu\\onedrive\\desktop\\deskproweb\\deskproweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9678A5AE-5DD7-453F-8401-02FD30F9B182}|DeskProWeb\\DeskProWeb.csproj|solutionrelative:deskproweb\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PerfilFuncionario.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Funcionario\\PerfilFuncionario.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Funcionario\\PerfilFuncionario.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Funcionario\\PerfilFuncionario.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Funcionario\\PerfilFuncionario.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAIwIYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:49:00.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FuncionarioController.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Controllers\\FuncionarioController.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Controllers\\FuncionarioController.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Controllers\\FuncionarioController.cs",
+              "RelativeToolTip": "DeskProWeb\\Controllers\\FuncionarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T00:32:48.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChamadoController.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Controllers\\ChamadoController.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Controllers\\ChamadoController.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Controllers\\ChamadoController.cs",
+              "RelativeToolTip": "DeskProWeb\\Controllers\\ChamadoController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAgwEEAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:55:16.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dbo.Usuarios [Dados]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/DeskProDB/True/SqlTable/dbo.Usuarios.sql",
+              "ToolTip": "dbo.Usuarios [Dados]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-23T23:35:58.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MeusChamados.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Chamado\\MeusChamados.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Chamado\\MeusChamados.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Chamado\\MeusChamados.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Chamado\\MeusChamados.cshtml",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAUwJsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:45:17.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AtualizarPerfilModel.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\AtualizarPerfilModel.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Models\\AtualizarPerfilModel.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\AtualizarPerfilModel.cs",
+              "RelativeToolTip": "DeskProWeb\\Models\\AtualizarPerfilModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T01:23:32.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PainelFuncionario.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Funcionario\\PainelFuncionario.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Funcionario\\PainelFuncionario.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Funcionario\\PainelFuncionario.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Funcionario\\PainelFuncionario.cshtml",
+              "ViewState": "AgIAANUAAAAAAAAAAAAIwOQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:46:51.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Chamado.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\Chamado.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Models\\Chamado.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\Chamado.cs",
+              "RelativeToolTip": "DeskProWeb\\Models\\Chamado.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:51:20.451Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251124004442_AdicionarResolucao.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Migrations\\20251124004442_AdicionarResolucao.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Migrations\\20251124004442_AdicionarResolucao.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Migrations\\20251124004442_AdicionarResolucao.cs",
+              "RelativeToolTip": "DeskProWeb\\Migrations\\20251124004442_AdicionarResolucao.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T00:44:43.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "main.js",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\wwwroot\\js\\main.js",
+              "RelativeDocumentMoniker": "DeskProWeb\\wwwroot\\js\\main.js",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\wwwroot\\js\\main.js",
+              "RelativeToolTip": "DeskProWeb\\wwwroot\\js\\main.js",
+              "ViewState": "AgIAABUAAAAAAAAAAAAqwF0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-23T20:03:03.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Acesso\\Login.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Acesso\\Login.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Acesso\\Login.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Acesso\\Login.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAmwGwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:38:43.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AbrirChamado.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Chamado\\AbrirChamado.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Chamado\\AbrirChamado.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Chamado\\AbrirChamado.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Chamado\\AbrirChamado.cshtml",
+              "ViewState": "AgIAALcAAAAAAAAAAAAAAMYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:42:32.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "auth.js",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\wwwroot\\js\\auth.js",
+              "RelativeDocumentMoniker": "DeskProWeb\\wwwroot\\js\\auth.js",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\wwwroot\\js\\auth.js",
+              "RelativeToolTip": "DeskProWeb\\wwwroot\\js\\auth.js",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowEkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-23T20:00:28.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IaAssistente.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Chamado\\IaAssistente.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Chamado\\IaAssistente.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Chamado\\IaAssistente.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Chamado\\IaAssistente.cshtml",
+              "ViewState": "AgIAALAAAAAAAAAAAAAmwN0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:44:45.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20251123225338_AdicionarTabelaChamados.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Migrations\\20251123225338_AdicionarTabelaChamados.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Migrations\\20251123225338_AdicionarTabelaChamados.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Migrations\\20251123225338_AdicionarTabelaChamados.cs",
+              "RelativeToolTip": "DeskProWeb\\Migrations\\20251123225338_AdicionarTabelaChamados.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:53:39.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChamadoInputModel.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\ChamadoInputModel.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Models\\ChamadoInputModel.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\ChamadoInputModel.cs",
+              "RelativeToolTip": "DeskProWeb\\Models\\ChamadoInputModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:54:39.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DeskProWeb.csproj",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\DeskProWeb.csproj",
+              "RelativeDocumentMoniker": "DeskProWeb\\DeskProWeb.csproj",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\DeskProWeb.csproj",
+              "RelativeToolTip": "DeskProWeb\\DeskProWeb.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-23T21:52:17.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Acesso\\Register.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Acesso\\Register.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Acesso\\Register.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Acesso\\Register.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:41:22.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Contexto.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\Contexto.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Models\\Contexto.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\Contexto.cs",
+              "RelativeToolTip": "DeskProWeb\\Models\\Contexto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:37:47.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251123220611_CriacaoInicial.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Migrations\\20251123220611_CriacaoInicial.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Migrations\\20251123220611_CriacaoInicial.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Migrations\\20251123220611_CriacaoInicial.cs",
+              "RelativeToolTip": "DeskProWeb\\Migrations\\20251123220611_CriacaoInicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:06:12.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginModel.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\LoginModel.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Models\\LoginModel.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\LoginModel.cs",
+              "RelativeToolTip": "DeskProWeb\\Models\\LoginModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:45:04.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AcessoController.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Controllers\\AcessoController.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Controllers\\AcessoController.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Controllers\\AcessoController.cs",
+              "RelativeToolTip": "DeskProWeb\\Controllers\\AcessoController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAiwEsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:14:51.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegistroModel.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\RegistroModel.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Models\\RegistroModel.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\RegistroModel.cs",
+              "RelativeToolTip": "DeskProWeb\\Models\\RegistroModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T22:14:01.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\appsettings.json",
+              "RelativeDocumentMoniker": "DeskProWeb\\appsettings.json",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\appsettings.json",
+              "RelativeToolTip": "DeskProWeb\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-23T20:45:33.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Program.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Program.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Program.cs",
+              "RelativeToolTip": "DeskProWeb\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAcAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:46:16.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "DeskProWeb\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Models\\Usuario.cs",
+              "RelativeToolTip": "DeskProWeb\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T20:36:49.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginFuncionario.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Acesso\\LoginFuncionario.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Acesso\\LoginFuncionario.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Acesso\\LoginFuncionario.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Acesso\\LoginFuncionario.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:40:20.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Politica.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Home\\Politica.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Home\\Politica.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Home\\Politica.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Home\\Politica.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:54:43.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAcwBUBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T19:27:19.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "DeskProWeb\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\deaqu\\OneDrive\\Desktop\\DeskProWeb\\DeskProWeb\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "DeskProWeb\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T20:11:03.81Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

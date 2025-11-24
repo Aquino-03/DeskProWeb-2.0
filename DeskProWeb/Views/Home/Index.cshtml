@@ -1,0 +1,280 @@
+﻿@{
+    Layout = null;
+}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DeskPro — Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="~/css/style.css">
+</head>
+<body>
+  <!-- header (completo via HTML + small js para estado auth) -->
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand">
+        <img src="images/logodesk.png" alt="DeskPro" class="logo">
+
+      </div>
+      <div class="search-login">
+        <div class="search">
+          <input type="search" placeholder="Buscar..." aria-label="buscar">
+          <button class="search-btn" aria-label="buscar">🔍</button>
+        </div>
+        <div id="auth-area" class="auth-area">
+          <!-- preenchido por JS -->
+          <a href="/Acesso/Login" class="btn small">Login / Register</a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li class="active"><a href="/Home/Index">Home</a></li>
+        <li><a href="#secao-download">Downloads</a></li>
+        <li><a href="/Chamado/MeusChamados">Meus Chamados</a></li>
+        <li><a href="#">Documentação</a></li>
+        <li><a href="#quem-somos">Quem somos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- hero -->
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-image">
+          <img src="images/bg-pattern.png" alt="" class="hero-thumb" />
+        </div>
+                <div class="abertura">
+                    <div >
+                        <img src="images/ia.jpg" alt="" class="imgia">
+                    </div>
+                    <div class="hero-copy">
+                    <h1><strong>Estamos aqui</strong> para resolver os seus <strong>problemas.</strong></h1>
+                    <p>Independente do ramo da sua empresa! </p>
+                    <p>A DeskPro facilita o seu dia a dia.</p>
+                    <a href="#" class="contato">Contate-nos.</a>
+                    </div>
+                </div>
+      </div>
+    </section>
+
+    <!-- vantagens -->
+    <section class="vantagens">
+      <h2><span>Vantagens</span> de ser cliente DeskPro</h2>
+      <div class="cards-grid">
+        <div class="card dark">
+          <div class="icon">🧠</div>
+          <div class="card-text"><strong>Inteligência</strong> e <span class="accent">Análise de Dados</span></div>
+        </div>
+        <div class="card dark">
+          <div class="icon">💲</div>
+          <div class="card-text"><strong>Redução de</strong> <span class="accent">CUSTOS</span></div>
+        </div>
+        <div class="card dark">
+          <div class="icon">💡</div>
+          <div class="card-text"><strong>Melhoria contínua</strong> e <span class="accent">INOVAÇÃO</span></div>
+        </div>
+        <div class="card dark">
+          <div class="icon">🤝</div>
+          <div class="card-text"><strong>Apoio aos seus</strong> <span class="accent">Colaboradores</span></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!--Quem Somos-->
+    <section class="quem-somos-deskpro" id="quem-somos">
+    <div class="container">
+        <h2 class="quem-somos-titulo">Quem Somos: DeskPro Systems LTDA</h2>
+
+        <div class="quem-somos-content">
+            <p>Na DeskPro Systems LTDA, nós acreditamos que o suporte de TI deve ser um motor de produtividade, e não um obstáculo. Somos uma empresa de tecnologia dedicada a reinventar a gestão de serviços e aprimorar a experiência do colaborador através da **Inteligência Artificial**.</p>
+
+            <h3 class="quem-somos-subtitulo">Nossa Missão</h3>
+            <p>Existimos para transformar a maneira como você gerencia o suporte, oferecendo uma plataforma de gestão de chamados (Service Desk) que é tão inteligente quanto a sua equipe.</p>
+
+            <h3 class="quem-somos-subtitulo">Nossa Trajetória de Sucesso</h3>
+            <p>Desde o início, fomos validados por clientes de grande escala. Nossas soluções de IA se provaram indispensáveis em ambientes de alta demanda, como no **YouTube**, onde conseguimos uma redução de 50% no Tempo Médio de Resolução (TMR) para o time de engenharia. Para o **PayPal**, nossa inteligência artificial garante a conformidade e auditoria imediata de acessos sensíveis, consolidando a segurança em serviços financeiros críticos. Essas parcerias nos permitem oferecer a você uma tecnologia robusta e testada no mais alto nível.</p>
+        </div>
+
+        <h3 class="quem-somos-subtitulo">Nossos Pilares de Valor:</h3>
+
+        <div class="pilares-grid">
+            <div class="pilar-box">
+                <span class="pilar-icon">🧠</span>
+                <h4>Inteligência e Análise de Dados</h4>
+                <p>Nossa IA resolve a maioria dos incidentes de rotina em segundos e fornece dados preditivos valiosos.</p>
+            </div>
+
+            <div class="pilar-box">
+                <span class="pilar-icon">⬇️</span>
+                <h4>Redução de Custos e Otimização</h4>
+                <p>Automatize até 70% dos chamados mais comuns, reduzindo drasticamente a carga operacional da sua equipe de TI.</p>
+            </div>
+
+            <div class="pilar-box">
+                <span class="pilar-icon">💡</span>
+                <h4>Apoio aos Seus Colaboradores</h4>
+                <p>Seus colaboradores obtêm respostas e soluções instantâneas 24/7, eliminando a frustração do tempo de espera.</p>
+            </div>
+
+            <div class="pilar-box">
+                <span class="pilar-icon">🎯</span>
+                <h4>Eficácia Comprovada</h4>
+                <p>Modelo de suporte híbrido: resolução imediata por IA e escalonamento para o time de especialistas em TI.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- download -->
+
+
+    <section class="download" 
+    id="secao-download">
+    <div class="secao-download">
+            <h3>Faça o download da versão administrador aqui</h3>
+</div>
+      <div class="download-box">
+        <h3>Baixar a versão mais recente</h3>
+        <div class="download-buttons">
+          <a href="/images/deskpro.png" class="btn" download>for MacOS</a> 
+
+          <a href="/images/deskpro.png" class="btn" download>for Windows</a>
+        </div>
+      </div>
+</section>
+
+    <!-- manual -->
+    <section class="download" id="secao-download">
+      <div class="download-box">
+        <h3>Baixar manual atualizado</h3>
+        <div class="download-buttons">
+          <a href="/images/deskpro.png" class="btn" download>for MacOS</a> 
+
+          <a href="/images/deskpro.png" class="btn" download>for Windows</a>
+        </div>
+      </div>
+</section>
+
+    <!-- parceiros -->
+<section class="partners">
+    <h4>Alguns dos nossos maiores parceiros</h4>
+    <div class="partner-logos">
+        <img src="images/youtube.png" alt="Logo YouTube" class="partner-logo">
+        <img src="images/paypal.png" alt="Logo PayPal" class="partner-logo">
+        <img src="images/linkedin.png" alt="Logo LinkedIn" class="partner-logo">
+        <img src="images/facebook.png" alt="Logo Facebook" class="partner-logo">
+        <img src="images/twitter.png" alt="Logo Twitter" class="partner-logo">
+        <img src="images/netflix.png" alt="Logo Netflix" class="partner-logo">
+        <img src="images/github.png" alt="Logo GitHub" class="partner-logo">
+        </div>
+        <div class="partner-logos2">
+        <img src="images/youtube.png" alt="Logo YouTube" class="partner-logo">
+        <img src="images/paypal.png" alt="Logo PayPal" class="partner-logo">
+        <img src="images/linkedin.png" alt="Logo LinkedIn" class="partner-logo">
+        <img src="images/facebook.png" alt="Logo Facebook" class="partner-logo">
+        <img src="images/twitter.png" alt="Logo Twitter" class="partner-logo">
+        <img src="images/netflix.png" alt="Logo Netflix" class="partner-logo">
+        <img src="images/github.png" alt="Logo GitHub" class="partner-logo">
+        </div>
+        <div class="partner-logos2">
+        <img src="images/youtube.png" alt="Logo YouTube" class="partner-logo">
+        <img src="images/paypal.png" alt="Logo PayPal" class="partner-logo">
+        <img src="images/linkedin.png" alt="Logo LinkedIn" class="partner-logo">
+        <img src="images/facebook.png" alt="Logo Facebook" class="partner-logo">
+        <img src="images/twitter.png" alt="Logo Twitter" class="partner-logo">
+        <img src="images/netflix.png" alt="Logo Netflix" class="partner-logo">
+        <img src="images/github.png" alt="Logo GitHub" class="partner-logo">
+        </div>
+        <div class="partner-logos2">
+        <img src="images/youtube.png" alt="Logo YouTube" class="partner-logo">
+        <img src="images/paypal.png" alt="Logo PayPal" class="partner-logo">
+        <img src="images/linkedin.png" alt="Logo LinkedIn" class="partner-logo">
+        <img src="images/facebook.png" alt="Logo Facebook" class="partner-logo">
+        <img src="images/twitter.png" alt="Logo Twitter" class="partner-logo">
+        <img src="images/netflix.png" alt="Logo Netflix" class="partner-logo">
+        <img src="images/github.png" alt="Logo GitHub" class="partner-logo">
+        </div>
+</section>
+  </main>
+
+  <!-- footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-contact">
+        <img src="images/logodesk.png" alt="DeskPro Systems LTDA Logo" class="footer-logo">
+        <p class="slogan">Inteligência Artificial para o seu Service Desk.</p>
+        <p class="contact-info">
+            <i class="fas fa-map-marker-alt"></i> Escritório Central: Av. Inovação, 1234 - São Paulo, SP<br>
+            <i class="fas fa-phone"></i> Suporte 24h: (11) 5555-DPRX<br>
+            <i class="fas fa-envelope"></i> Contato: contato@deskpro.com.br
+        </p>
+      </div>
+
+      <div class="footer-columns">
+        <div>
+          <h5>PRODUTOS</h5>
+          <ul>
+            <li><a href="#">DeskPro Enterprise</a></li>
+            <li><a href="#">DeskPro Standard</a></li>
+            <li><a href="#">Add-ons e Módulos</a></li>
+            <li><a href="#">Planos e Preços</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>SOLUÇÕES</h5>
+          <ul>
+            <li><a href="#">Redução de Custos</a></li>
+            <li><a href="#">Gestão de Ativos</a></li>
+            <li><a href="#">Suporte ao Cliente</a></li>
+            <li><a href="#">Análise Preditiva</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>DOCUMENTAÇÃO</h5>
+          <ul>
+            <li><a href="#">Manual de Uso</a></li>
+            <li><a href="/Home/Politica">Politica de privacidade</a></li>
+            <li><a href="#">Base de Conhecimento</a></li>
+            <li><a href="#">Status do Sistema</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>SOBRE NÓS</h5>
+          <ul>
+            <li><a href="#">Quem Somos</a></li>
+            <li><a href="#">Nossa Tecnologia (IA)</a></li>
+            <li><a href="#">Histórias de Sucesso</a></li>
+            <li><a href="#">Carreiras</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-social">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-facebook-square"></i></a>
+        <a href="#"><i class="fab fa-twitter-square"></i></a>
+    </div>
+
+    <div class="footer-bottom">
+        © <span id="year">2025</span> DeskPro Systems LTDA. Todos os direitos reservados.
+    </div>
+  </footer>
+
+<script>
+  // Script para atualizar o ano automaticamente
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+  <script src="~/js/main.js"></script>
+  <script src="~/js/auth.js"></script>
+</body>
+</html>

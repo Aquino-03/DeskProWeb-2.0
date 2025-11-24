@@ -1,0 +1,109 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DeskPro — Perfil do Funcionário</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="~/css/style.css">
+  <style>
+    /* ====== ESTILOS EXTRAS DO PERFIL ====== */
+    .perfil-header {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+    .perfil-header h2 {
+      margin: 0;
+      font-size: 28px;
+      color: #00a983;
+    }
+    .perfil-header p {
+      color: #6b7b86;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    /* layout dos campos lado a lado */
+    .perfil-form-row {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .perfil-form-row label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .perfil-form-row .perfil-field {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* centraliza e ajusta o botão */
+    .perfil-btn {
+      margin-top: 18px;
+      text-align: center;
+    }
+
+    /* feedback */
+    #perfilMsg {
+      text-align: center;
+      margin-top: 12px;
+    }
+
+    /* responsivo */
+        @@media (max-width: 800px) {
+      .perfil-form-row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand">
+        <img src="images/logodesk.png" alt="DeskPro" class="logo">
+      </div>
+      <div class="search-login">
+        <div id="auth-area" class="auth-area">
+          <a href="/Funcionario/PainelFuncionario" class="btn small outline">⬅ Voltar</a>
+          <button onclick="DeskProStaffAuth.logout(); window.location='/Acesso/LoginFuncionario'" class="btn small">Sair</button>
+        </div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/Funcionario/PainelFuncionario" class="politica">Politica de privacidade</a></li>
+
+      </ul>
+    </nav>
+  </header>
+<section class="privacidade">
+
+
+  <label for=""><b>Política de Privacidade da DeskPro Systems LTDA</b> <br><br>Esta Política de Privacidade descreve como a DeskPro Systems LTDA (doravante referida como "DeskPro") coleta, utiliza, armazena, compartilha e protege as informações pessoais de seus usuários e colaboradores, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 - LGPD).Ao utilizar nosso sistema de Help Desk e Service Desk, o usuário concorda com as práticas descritas nesta política.
+    <br><br>
+   <strong>1. Dados Coletados.</strong> A DeskPro processa dados pessoais estritamente necessários para a operação e melhoria do serviço de Help Desk, com base nas seguintes finalidades:Categoria do DadoFinalidade do TratamentoBase Legal (LGPD)Dados de IdentificaçãoCriar e gerenciar a conta de usuário para abertura e acompanhamento de chamados.Execução de Contrato (com o Cliente/Empresa)Nome CompletoE-mail CorporativoTelefone de ContatoCargo/DepartamentoDados do Chamado (Conteúdo)Diagnosticar, resolver, documentar e classificar incidentes/solicitações.Legítimo Interesse (Melhoria do Serviço e IA)Descrição do problemaAnexos e screenshotsHistórico de InteraçõesDados de Desempenho e Uso (Analytics)Melhorar a qualidade do atendimento, treinar o modelo de IA e gerar relatórios de eficácia (TMR, SLA).Legítimo Interesse (Melhoria do Serviço)Endereço IP e Logs de AcessoBrowser e Sistema OperacionalAvaliação de Satisfação
+    <br><br>
+    <strong>2. Como Usamos os Dados.</strong> Os dados coletados são usados exclusivamente para os seguintes propósitos:Processamento e Resolução de Chamados: Gerenciar o ciclo de vida de cada solicitação, desde a abertura até o fechamento.Treinamento de Inteligência Artificial (IA): O conteúdo dos chamados e o histórico de resolução são anonimizados ou pseudonimizados e utilizados para treinar e refinar o modelo de IA, melhorando a capacidade de resolução automática e o diagnóstico preditivo.Comunicação: Envio de notificações sobre o status do chamado e informações essenciais do serviço.Segurança e Auditoria: Manter registros de acesso para garantir a segurança do sistema e o cumprimento de obrigações legais.
+    <br><br>
+
+    <strong>3. Compartilhamento de Dados.</strong> A DeskPro se compromete a não vender, alugar ou compartilhar dados pessoais com terceiros para fins de marketing ou publicidade. O compartilhamento de dados ocorre apenas nas seguintes circunstâncias e estritamente para a prestação do serviço:Com Colaboradores e Equipe de Suporte: Acesso restrito aos agentes de Help Desk (internos ou do cliente) para tratar e resolver o chamado.Com a Empresa Cliente: A empresa que contratou o sistema DeskPro tem acesso aos dados de seus colaboradores para fins de gestão de serviços e relatórios de desempenho.Com Prestadores de Serviço (Operadores): Empresas terceirizadas que hospedam e mantêm a infraestrutura de software (ex.: serviços de cloud computing), que operam sob contratos que exigem o cumprimento rigoroso da LGPD e medidas de segurança.Para Cumprimento Legal: Quando exigido por lei, ordem judicial ou autoridades competentes.
+    <br><br>
+    <strong>4. Direitos do Titular de Dados (LGPD).</strong> Em conformidade com a LGPD, o titular dos dados possui os seguintes direitos, que podem ser exercidos mediante solicitação ao Encarregado de Dados (DPO) da DeskPro:Confirmação e Acesso: Obter a confirmação da existência de tratamento e o acesso aos dados.Correção: Solicitar a correção de dados incompletos, inexatos ou desatualizados.Anonimização, Bloqueio ou Eliminação: Solicitar que dados desnecessários, excessivos ou tratados em desconformidade com a LGPD sejam tratados sob essas modalidades.Portabilidade: Requerer a transferência dos dados a outro fornecedor de serviço, se aplicável.Eliminação: Solicitar a exclusão de dados pessoais tratados com o consentimento do titular.Revogação do Consentimento: Revogar o consentimento a qualquer momento, quando o tratamento tiver como base legal o consentimento.
+
+    <br><br>
+    <strong>5. Segurança dos Dados.</strong> A DeskPro adota medidas técnicas e organizacionais rigorosas para proteger os dados pessoais contra acesso não autorizado, destruição, perda, alteração ou qualquer forma de tratamento inadequado ou ilícito, incluindo:Criptografia de dados em trânsito e em repouso.Controles de acesso rigorosos baseados na necessidade (princípio do least privilege).Monitoramento contínuo de segurança e registros de logs.6. Encarregado de Dados (DPO)Para quaisquer dúvidas, solicitações ou exercício dos direitos do titular relacionados a esta Política de Privacidade ou ao tratamento de dados pela DeskPro, por favor, entre em contato com nosso Encarregado de Dados (DPO):DeskPro Systems LTDA (DPO)E-mail: DPO@deskpro.com.brEndereço: Av. Inovação, 1234 - São Paulo, SP</label>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">© <span id="year"></span> DeskPro Systems</div>
+  </footer>
+
+
+</body>
+</html>

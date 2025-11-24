@@ -1,0 +1,222 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DeskPro — Assistente IA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="~/css/style.css">
+  <style>
+    /* Ajustes específicos do Chat */
+    main {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      background-color: #f0f2f5; /* Fundo leve para destacar o chat */
+    }
+    .chat-container {
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      max-width: 800px;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      height: 70vh;
+      overflow: hidden; /* Garante que bordas arredondadas funcionem */
+    }
+    .messages {
+      flex: 1;
+      padding: 20px;
+      overflow-y: auto;
+      background: #fff;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .msg {
+      padding: 12px 18px;
+      border-radius: 18px;
+      max-width: 80%;
+      line-height: 1.5em;
+      font-size: 0.95rem;
+      word-wrap: break-word;
+    }
+    .user {
+      background: #00c896; /* Verde do DeskPro */
+      color: #092a2e;
+      align-self: flex-end; /* Joga para direita */
+      border-bottom-right-radius: 4px;
+    }
+    .assistant {
+      background: #f1f0f0;
+      color: #333;
+      align-self: flex-start; /* Joga para esquerda */
+      border-bottom-left-radius: 4px;
+    }
+    .input-area {
+      display: flex;
+      padding: 20px;
+      background: #fff;
+      border-top: 1px solid #eee;
+    }
+    textarea {
+      flex: 1;
+      border: 1px solid #ddd;
+      border-radius: 25px;
+      padding: 12px 20px;
+      resize: none;
+      font-family: 'Poppins', sans-serif;
+      outline: none;
+      height: 50px; /* Altura fixa inicial */
+    }
+    textarea:focus { border-color: #00c896; }
+
+    button#sendBtn {
+      background: #00c896;
+      color: #092a2e;
+      border: none;
+      border-radius: 50%; /* Botão redondo */
+      width: 50px;
+      height: 50px;
+      margin-left: 10px;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      transition: .2s;
+    }
+    button#sendBtn:hover { transform: scale(1.05); }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand">
+        <a href="/Home/Index">
+           <img src="~/images/logodesk.png" alt="DeskPro" class="logo">
+        </a>
+      </div>
+      <div class="search-login">
+        <div class="search">
+          <input type="search" placeholder="Buscar..." aria-label="buscar">
+          <button class="search-btn">🔍</button>
+        </div>
+        <div id="auth-area" class="auth-area"></div>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/Home/Index">Home</a></li>
+        <li><a href="/Chamado/MeusChamados">Meus Chamados</a></li>
+        <li><a href="#">Documentação</a></li>
+        <li><a href="/Home/Index#quem-somos">Quem somos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="chat-container">
+      <div class="messages" id="messages">
+          <div class="msg assistant">Olá! Sou a IA do DeskPro. Como posso te ajudar com problemas técnicos hoje?</div>
+      </div>
+      <div class="input-area">
+        <textarea id="userInput" placeholder="Digite sua dúvida aqui..."></textarea>
+        <button id="sendBtn">➤</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">© <span id="year"></span> DeskPro Systems LTDA</div>
+  </footer>
+
+  <script src="~/js/main.js"></script>
+  <script src="~/js/auth.js?v=2"></script>
+
+  <script>
+    // 1. Configurações Iniciais
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const messagesDiv = document.getElementById('messages');
+    const input = document.getElementById('userInput');
+    const btn = document.getElementById('sendBtn');
+
+    // 2. Função para adicionar balão na tela
+    function addMessage(role, text) {
+      const div = document.createElement('div');
+      div.className = `msg ${role}`;
+      // Usar innerHTML permite quebra de linha se a IA mandar, mas textContent é mais seguro.
+      // Vamos usar textContent para segurança.
+      div.textContent = text; 
+      messagesDiv.appendChild(div);
+      messagesDiv.scrollTop = messagesDiv.scrollHeight; // Rola para baixo
+    }
+
+    // 3. Enviar mensagem para o Backend (C#)
+    async function sendMessage(text) {
+      if (!text) return;
+
+      // Adiciona mensagem do usuário
+      addMessage('user', text);
+      input.value = '';
+
+      // Adiciona "Pensando..."
+      const loadingDiv = document.createElement('div');
+      loadingDiv.className = 'msg assistant';
+      loadingDiv.textContent = '...';
+      messagesDiv.appendChild(loadingDiv);
+      messagesDiv.scrollTop = messagesDiv.scrollHeight;
+
+      try {
+        // CHAMA O NOSSO CONTROLLER C#
+        const res = await fetch('/Chamado/GerarRespostaIA', {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ message: text }) // Manda { message: "texto" }
+        });
+
+        const data = await res.json();
+
+        // Remove o "Pensando..."
+        messagesDiv.removeChild(loadingDiv);
+
+        if (data.success) {
+            addMessage('assistant', data.reply);
+        } else {
+            addMessage('assistant', "Erro: " + data.message);
+        }
+
+      } catch (error) {
+        messagesDiv.removeChild(loadingDiv);
+        addMessage('assistant', "Erro de conexão com o servidor.");
+        console.error(error);
+      }
+    }
+
+    // 4. Eventos de clique e Enter
+    btn.addEventListener('click', () => sendMessage(input.value.trim()));
+
+    input.addEventListener('keypress', e => {
+      if (e.key === 'Enter' && !e.shiftKey) {
+        e.preventDefault();
+        sendMessage(input.value.trim());
+      }
+    });
+
+    // 5. Verifica se veio redirecionado com uma dúvida pronta (da tela de Abrir Chamado)
+    // Se o usuário clicou em "Tentar resolver com IA" e já tinha digitado algo
+    /* (Opcional - Lógica extra) */
+    const params = new URLSearchParams(window.location.search);
+    /* Se você quiser implementar isso depois, pode pegar o parametro 'duvida' aqui */
+
+  </script>
+</body>
+</html>

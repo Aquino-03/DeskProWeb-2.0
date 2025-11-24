@@ -1,0 +1,156 @@
+﻿@{
+    Layout = null;
+}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DeskPro — Meus Chamados</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="~/css/style.css">
+
+  <style>
+      .tickets-list { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+
+      .ticket { 
+          background: #fff; 
+          padding: 25px; 
+          border-radius: 10px; 
+          box-shadow: 0 4px 10px rgba(0,0,0,0.05); 
+          margin-bottom: 25px; 
+          border-left: 6px solid #00c896;
+      }
+
+      .ticket header { display: flex; justify-content: space-between; margin-bottom: 15px; border-bottom: 1px solid #f0f0f0; padding-bottom: 10px; }
+      .ticket h3 { margin: 0; color: #00c896; font-size: 1.2rem; }
+
+      /* Texto escuro para leitura */
+      .ticket p { color: #444; line-height: 1.6; margin: 10px 0; }
+      .ticket strong { color: #0c2733; }
+
+      .meta { font-size: 0.85rem; color: #777; text-align: right; }
+
+      .status { padding: 6px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; }
+      .status-Aberto { background: #ffebee; color: #d32f2f; }
+      .status-EmAtendimento { background: #e3f2fd; color: #1976d2; }
+      .status-Concluido { background: #e8f5e9; color: #388e3c; }
+
+      /* === CAIXA DA RESPOSTA === */
+      .resolucao-box {
+          background-color: #f1f8e9;
+          border: 1px solid #c5e1a5;
+          border-radius: 8px;
+          padding: 15px;
+          margin-top: 15px;
+      }
+      .resolucao-titulo { color: #2e7d32; font-weight: bold; display: block; margin-bottom: 5px; }
+      .resolucao-data { font-size: 0.8rem; color: #558b2f; margin-top: 5px; display: block; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand"><img src="~/images/logodesk.png" alt="DeskPro" class="logo"></div>
+      <div class="search-login"><div id="auth-area" class="auth-area"></div></div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/Home/Index">Home</a></li>
+        <li><a href="/Chamado/AbrirChamado">Abrir Novo</a></li>
+        <li class="active"><a href="/Chamado/MeusChamados">Meus Chamados</a></li>
+        <li><a href="/Home/Index#quem-somos">Quem somos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="tickets-list">
+      <h2 style="color: #0c2733; border-bottom: 2px solid #00c896; display: inline-block; margin-bottom: 20px;">Meus Chamados</h2>
+      <div id="ticketsContainer">
+          <p class="muted">Carregando...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">© <span id="year5"></span> DeskPro Systems</div>
+  </footer>
+
+  <script src="~/js/main.js"></script>
+  <script src="~/js/auth.js?v=5"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+
+      if (!DeskProAuth.isLogged()) {
+        window.location.href = '/Acesso/Login';
+        return;
+      }
+
+      const container = document.getElementById('ticketsContainer');
+      const user = DeskProAuth.getCurrentUser();
+
+      try {
+        const response = await fetch(`/Chamado/ListarPorUsuario?userId=${user.id}`);
+        const tickets = await response.json();
+
+        if (!tickets || tickets.length === 0) {
+          container.innerHTML = `
+            <div style="text-align:center; padding: 40px;">
+              <p class="muted">Você ainda não abriu nenhum chamado.</p>
+              <a href="/Chamado/AbrirChamado" class="btn">Abra um agora</a>
+            </div>`;
+          return;
+        }
+
+        container.innerHTML = tickets.map(t => {
+            const statusClass = t.status.replace(/\s/g, '');
+
+            // === LÓGICA PARA MOSTRAR A RESPOSTA ===
+            let htmlResposta = '';
+
+            if (t.status === 'Concluido' && t.resolucao) {
+                const dataFim = t.dataFechamento ? new Date(t.dataFechamento).toLocaleString('pt-BR') : '';
+
+                htmlResposta = `
+                    <div class="resolucao-box">
+                        <span class="resolucao-titulo">✅ Resposta do Técnico:</span>
+                        <p style="margin:0; color:#333;">${t.resolucao}</p>
+                        <span class="resolucao-data">Resolvido em: ${dataFim}</span>
+                    </div>
+                `;
+            }
+
+            return `
+              <article class="ticket">
+                <header>
+                  <h3>${t.assunto}</h3> 
+                  <div class="meta">
+                    Aberto em: ${new Date(t.dataAbertura).toLocaleString('pt-BR')}
+                  </div>
+                </header>
+
+                <p><strong>Descrição:</strong> ${t.descricao}</p>
+
+                ${t.anexo ? `<p><strong>Anexo:</strong> ${t.anexo}</p>` : ''}
+
+                ${htmlResposta}
+
+                <div style="margin-top: 15px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #eee; padding-top: 10px;">
+                  <span class="status status-${statusClass}">${t.status}</span>
+                  <small style="color:#999">Protocolo: #${t.id}</small>
+                </div>
+              </article>
+            `;
+        }).join('');
+
+      } catch (err) {
+        console.error(err);
+        container.innerHTML = `<p style="color:red">Erro ao carregar chamados.</p>`;
+      }
+    });
+
+    document.getElementById('year5').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

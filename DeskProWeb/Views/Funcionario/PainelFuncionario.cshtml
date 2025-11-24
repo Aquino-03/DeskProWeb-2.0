@@ -1,0 +1,230 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DeskPro — Painel do Funcionário</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="~/css/style.css">
+
+  <style>
+      /* === ESTILOS DO PAINEL TÉCNICO === */
+      .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+      h2 { color: #0c2733; margin-bottom: 20px; border-bottom: 2px solid #00c896; display: inline-block; padding-bottom: 5px; }
+
+      .ticket { 
+          background: #fff; 
+          padding: 25px; 
+          border-radius: 10px; 
+          box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
+          margin-bottom: 25px; 
+          border-left: 6px solid #0c2733; 
+      }
+
+      .ticket header { 
+          display: flex; justify-content: space-between; align-items: flex-start;
+          margin-bottom: 15px; border-bottom: 1px solid #f0f0f0; padding-bottom: 10px;
+      }
+      .ticket h3 { margin: 0; color: #00c896; font-size: 1.3rem; }
+      .meta { font-size: 0.9rem; color: #666; text-align: right; }
+      .client-info { color: #0c2733; font-weight: 700; font-size: 1rem; }
+      .ticket p { color: #444; line-height: 1.6; font-size: 0.95rem; margin: 10px 0; }
+
+      /* === CORREÇÃO DO RODAPÉ DO CARD === */
+      .ticket-actions { 
+          margin-top: 20px; 
+          padding-top: 15px; 
+          border-top: 1px solid #eee;
+          display: flex; 
+          justify-content: space-between; /* Isso separa Esquerda e Direita */
+          align-items: center;
+      }
+
+      /* Status Badges */
+      .status { padding: 6px 12px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; text-transform: uppercase; }
+      .status-Aberto { background: #ffebee; color: #d32f2f; border: 1px solid #ffcdd2; }
+      .status-EmAtendimento { background: #e3f2fd; color: #1976d2; border: 1px solid #bbdefb; }
+      .status-Concluido { background: #e8f5e9; color: #388e3c; border: 1px solid #c8e6c9; }
+
+      /* Botões */
+      .btn-action { padding: 8px 25px; border-radius: 6px; font-weight: 600; cursor: pointer; transition: .2s; text-decoration: none; border:none; }
+
+      .btn-atender { background: #00c896; color: #0c2733; }
+      .btn-atender:hover { background: #00a983; color: #fff; transform: translateY(-2px); box-shadow: 0 2px 5px rgba(0,0,0,0.2); }
+
+      .btn-finalizar { background: #0c2733; color: #fff; width: 100%; margin-top: 10px; }
+      .btn-finalizar:hover { background: #000; }
+
+      /* Área de Resposta */
+      .response-area { width: 100%; margin-top: 15px; background: #f9f9f9; padding: 15px; border-radius: 8px; border: 1px solid #eee; }
+      .response-area textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-family: 'Poppins', sans-serif; resize: vertical; }
+
+      .resolucao-box { background: #e8f5e9; padding: 15px; border-radius: 6px; margin-top: 15px; border-left: 4px solid #388e3c; color: #2e7d32; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand"><img src="~/images/logodesk.png" alt="DeskPro" class="logo"></div>
+      <div class="search-login"><div id="auth-area" class="auth-area"></div></div>
+    </div>
+    <nav class="main-nav">
+      <ul>
+        <li class="active"><a href="/Funcionario/PainelFuncionario">Fila de Chamados</a></li>
+        <li><a href="/Funcionario/PerfilFuncionario">Perfil</a></li>
+        <li><a href="/Home/Index" target="_blank">Ir para o Site</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="tickets-list">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 10px;">
+          <h2>Fila de Atendimento</h2>
+          <button onclick="carregarChamados()" class="btn small outline">🔄 Atualizar Lista</button>
+      </div>
+      <div id="ticketsContainer"><p class="muted" style="text-align:center; margin-top: 40px;">Carregando fila...</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">© <span id="year5"></span> DeskPro Systems - Área Técnica</div>
+  </footer>
+
+ <script src="~/js/main.js"></script>
+  <script src="~/js/auth.js?v=5"></script>
+
+  <script>
+    document.getElementById('year5').textContent = new Date().getFullYear();
+
+    // === 1. ATENDER (URL CORRIGIDA) ===
+    async function atenderChamado(id) {
+        if(!confirm("Deseja iniciar o atendimento deste chamado?")) return;
+
+        try {
+            // MUDANÇA AQUI: De /Chamado/Atender para /Funcionario/Atender
+            const response = await fetch(`/Funcionario/Atender?id=${id}`, { 
+                method: 'POST' 
+            });
+            const result = await response.json();
+
+            if(result.success) {
+                carregarChamados(); 
+            } else {
+                alert("Erro: " + result.message);
+            }
+        } catch (error) { console.error(error); }
+    }
+
+    // === 2. FINALIZAR (URL CORRIGIDA) ===
+    async function finalizarChamado(id) {
+        const texto = document.getElementById(`resp-${id}`).value;
+        if(!texto.trim()) { alert("Por favor, digite a solução técnica para o cliente."); return; }
+
+        if(!confirm("Tem certeza que deseja finalizar o chamado?")) return;
+
+        try {
+            // MUDANÇA AQUI: De /Chamado/Finalizar para /Funcionario/Finalizar
+            const response = await fetch('/Funcionario/Finalizar', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ ChamadoId: id, Resposta: texto })
+            });
+            const result = await response.json();
+
+            if(result.success) {
+                alert("Chamado finalizado com sucesso!");
+                carregarChamados();
+            } else {
+                alert(result.message);
+            }
+        } catch (error) { console.error(error); alert("Erro de conexão."); }
+    }
+
+    // === 3. CARREGAR LISTA ===
+    async function carregarChamados() {
+        const container = document.getElementById("ticketsContainer");
+        try {
+            // A listagem continua no ChamadoController ou você moveu também?
+            // Se moveu para Funcionario, mude aqui também.
+            // Vou assumir que ListarTodos continua em ChamadoController por enquanto, 
+            // mas se der 404, mude para /Funcionario/ListarTodos
+            const response = await fetch('/Chamado/ListarTodos'); 
+            const chamados = await response.json();
+
+            if (!chamados || chamados.length === 0) {
+                container.innerHTML = `<div style="text-align:center; padding: 50px; color: #666;"><h3>Tudo limpo! 🏖️</h3><p>Sem chamados pendentes.</p></div>`;
+                return;
+            }
+
+            container.innerHTML = chamados.map(t => {
+                const statusClass = t.status.replace(/\s/g, ''); 
+
+                let conteudoAcao = '';
+
+                if (t.status === 'Aberto') {
+                    conteudoAcao = `<button class="btn-action btn-atender" onclick="atenderChamado(${t.id})">Atender Chamado</button>`;
+                } 
+                else if (t.status === 'Em Atendimento') {
+                    conteudoAcao = `
+                        </div>
+                        <div class="response-area">
+                            <label style="font-weight:bold; color:#0c2733; display:block; margin-bottom:5px;">👨‍🔧 Solução Técnica:</label>
+                            <textarea id="resp-${t.id}" rows="4" placeholder="Descreva o procedimento realizado..."></textarea>
+                            <button class="btn-action btn-finalizar" onclick="finalizarChamado(${t.id})">✅ Finalizar Chamado</button>
+                        </div>
+                        <div>
+                    `;
+                } 
+                else if (t.status === 'Concluido') {
+                    conteudoAcao = `
+                        </div>
+                        <div class="resolucao-box">
+                            <strong>✅ Solução Aplicada:</strong><br>
+                            ${t.resolucao || "Sem descrição."}
+                        </div>
+                        <div>
+                    `;
+                }
+
+                return `
+                  <article class="ticket">
+                    <header>
+                      <div>
+                          <h3>${t.assunto}</h3>
+                          <span style="font-size:0.8rem; color:#999;">ID: #${t.id}</span>
+                      </div>
+                      <div class="meta">
+                        <div>Aberto por: <span class="client-info">${t.nomeCliente}</span></div>
+                        <div>${new Date(t.dataAbertura).toLocaleString('pt-BR')}</div>
+                      </div>
+                    </header>
+                    <p><strong>Descrição:</strong> ${t.descricao}</p>
+                    ${t.anexo ? `<p><strong>📎 Anexo:</strong> ${t.anexo}</p>` : ''}
+                    <div class="ticket-actions">
+                      <span class="status status-${statusClass}">${t.status}</span>
+                      <div style="display:flex; gap:10px;">
+                          ${conteudoAcao}
+                      </div>
+                    </div>
+                  </article>
+                `;
+            }).join("");
+
+        } catch (err) { console.error(err); }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const user = DeskProAuth.getCurrentUser();
+        if (!user || (user.tipo !== 'Funcionario' && user.tipo !== 'Admin')) {
+            window.location.href = "/Acesso/Login";
+            return;
+        }
+        carregarChamados();
+    });
+  </script>
+</body>
+</html>

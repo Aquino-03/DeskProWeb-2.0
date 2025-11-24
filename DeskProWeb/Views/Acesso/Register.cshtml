@@ -1,0 +1,145 @@
+﻿@{
+    Layout = null;
+}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DeskPro — Registrar</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="~/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand">
+        <img src="~/images/logodesk.png" alt="DeskPro" class="logo">
+      </div>
+
+      <div class="search-login">
+        <div class="search">
+          <input type="search" placeholder="Buscar..." aria-label="buscar">
+          <button class="search-btn" aria-label="buscar">🔍</button>
+        </div>
+        <div id="auth-area" class="auth-area"></div>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/Home/Index">Home</a></li>
+        <li><a href="#">Downloads</a></li>
+        <li><a href="#">Documentação</a></li>
+        <li><a href="#">Quem somos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="auth-page">
+    <div class="auth-card">
+      <h2>Registrar</h2>
+
+      <form id="registerForm">
+        <label for="name">Nome</label>
+        <input id="name" type="text" required>
+
+        <label for="empresa">Empresa</label>
+        <input id="empresa" type="text" required>
+
+        <label for="email">E-mail</label>
+        <input id="email" type="email" required>
+
+        <label for="password">Senha</label>
+        <input id="password" type="password" required>
+
+        <label for="confirm">Confirmar senha</label>
+        <input id="confirm" type="password" required>
+
+        <button type="submit" class="btn">Criar conta</button>
+
+        <p class="muted">Já tem conta? <a href="/Acesso/Login">Entrar</a></p>
+        <p id="registerMsg" class="success" style="display:none;"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <img src="~/images/logodesk.png" alt="logo" class="footer-logo">
+      </div>
+
+      <div class="footer-columns">
+        <div>
+          <h5>PRODUTOS</h5>
+          <ul><li>DeskPro Enterprise</li></ul>
+        </div>
+        <div>
+          <h5>DOCUMENTAÇÃO</h5>
+          <ul><li>Manual</li></ul>
+        </div>
+        <div>
+          <h5>SERVIÇOS</h5>
+          <ul><li>Suporte</li></ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="year5"></span> DeskPro Systems</div>
+  </footer>
+
+  <script src="~/js/main.js"></script>
+  <script src="~/js/auth.js"></script>
+
+  <script>
+    document.getElementById('registerForm').addEventListener('submit', function(e){
+      e.preventDefault();
+
+      const name = document.getElementById('name').value.trim();
+      const empresa = document.getElementById('empresa').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const password = document.getElementById('password').value;
+      const confirm = document.getElementById('confirm').value;
+
+      const msgEl = document.getElementById('registerMsg');
+
+      // Validação de senhas iguais
+      if(password !== confirm){
+        msgEl.style.display = 'block';
+        msgEl.style.color = 'red';
+        msgEl.textContent = "As senhas não coincidem!";
+        return;
+      }
+
+      // Aviso visual para o usuário saber que clicou
+      msgEl.style.display = 'block';
+      msgEl.style.color = '#666'; 
+      msgEl.textContent = "Processando...";
+
+      // === AQUI MUDOU: Usamos .then porque a resposta vem do servidor ===
+      DeskProAuth.register({
+        name,
+        empresa,
+        email,
+        password
+      }).then(res => {
+
+          if(res.success){
+            // Sucesso: Texto verde e redireciona
+            msgEl.style.color = "lightgreen";
+            msgEl.textContent = res.message;
+
+            setTimeout(() => window.location.href = '/Acesso/Login', 1500);
+          } else {
+            // Erro: Texto vermelho com a mensagem do C#
+            msgEl.style.color = "red";
+            msgEl.textContent = res.message;
+          }
+
+      });
+    });
+  </script>
+
+</body>
+</html>

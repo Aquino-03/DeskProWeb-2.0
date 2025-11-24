@@ -1,0 +1,199 @@
+﻿@{
+    Layout = null;
+}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DeskPro — Abrir Chamado</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="~/css/style.css">
+
+  <style>
+    /* Seus estilos originais mantidos */
+    .ticket-form {
+      background: #0c2733;
+      padding: 40px;
+      border-radius: 16px;
+      max-width: 850px;
+      margin: auto;
+      margin-top: 30px;
+    }
+    .ticket-form h2 {
+      margin-bottom: 20px;
+      text-align: left;
+      width: 100%;
+      font-size: 1.8rem;
+      color: #fff; /* Ajuste para garantir leitura */
+    }
+    #ticketForm {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    #ticketForm .form-group,
+    #ticketForm textarea,
+    #ticketForm input {
+      width: 100%;
+    }
+    .ia-btn {
+      background: #00c896;
+      color: white;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-bottom: 20px;
+      cursor: pointer;
+      transition: .2s;
+      border: none;
+    }
+    .ia-btn:hover {
+      background: #ffffff;
+      color: #092a2e;
+    }
+    .form-actions {
+      margin-top: 20px;
+      display: flex;
+      gap: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-top">
+      <div class="brand">
+        <a href="/Home/Index">
+           <img src="~/images/logodesk.png" alt="DeskPro" class="logo">
+        </a>
+      </div>
+
+      <div class="search-login">
+        <div class="search">
+          <input type="search" placeholder="Buscar..." aria-label="buscar">
+          <button class="search-btn">🔍</button>
+        </div>
+        <div id="auth-area" class="auth-area"></div>
+      </div>
+    </div>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/Home/Index">Home</a></li>
+        <li><a href="#">Downloads</a></li>
+        <li><a href="/Chamado/MeusChamados">Meus Chamados</a></li>
+        <li><a href="#">Documentação</a></li>
+        <li><a href="/Home/Index#quem-somos">Quem somos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ticket-form">
+      <h2>Abrir Chamado</h2>
+
+      <button type="button" id="btnIA" class="ia-btn">💡 Tentar resolver com IA</button>
+
+      <form id="ticketForm">
+        <div class="form-group full">
+          <label for="title">Assunto</label>
+          <input id="title" type="text" required>
+        </div>
+
+        <div class="form-group full">
+          <label for="description">Descrição (máx. 400 caracteres)</label>
+          <textarea id="description" rows="7" maxlength="400" required></textarea>
+        </div>
+
+        <div class="form-group full">
+          <label for="attachment">Anexo</label>
+          <input id="attachment" type="file" accept=".jpg,.png,.pdf,.doc,.docx">
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Abrir Chamado</button>
+          <a href="/Chamado/MeusChamados" class="btn outline">Ver meus chamados</a>
+        </div>
+
+        <p id="ticketMsg" class="success" style="display:none; margin-top:15px;"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">© <span id="year"></span> DeskPro Systems LTDA</div>
+  </footer>
+
+  <script src="~/js/main.js"></script>
+  <script src="~/js/auth.js?v=2"></script>
+  <script>
+    // 1. Atualiza ano
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // 2. Verifica se está logado
+    if (!DeskProAuth.isLogged()) {
+      window.location.href = '/Acesso/Login';
+    }
+
+    // 3. Botão IA
+    document.getElementById('btnIA').addEventListener('click', () => {
+        window.location.href = "/Chamado/IaAssistente";
+    });
+
+    // 4. ENVIO DO FORMULÁRIO
+    document.getElementById('ticketForm').addEventListener('submit', async e => {
+      e.preventDefault();
+
+      const title = document.getElementById('title').value.trim();
+      const description = document.getElementById('description').value.trim();
+      const msgEl = document.getElementById('ticketMsg');
+
+      // Pega o usuário logado para saber o ID
+      const user = DeskProAuth.getCurrentUser();
+
+      msgEl.style.display = "block";
+      msgEl.style.color = "#ccc";
+      msgEl.textContent = "Enviando...";
+
+      // Monta os dados para enviar ao C#
+      const dadosChamado = {
+          Assunto: title,
+          Descricao: description,
+          UsuarioId: user.id // Importante: O ID vem do localStorage (salvo no login)
+      };
+
+      try {
+          const response = await fetch('/Chamado/Criar', {
+             method: 'POST',
+             headers: { 'Content-Type': 'application/json' },
+             body: JSON.stringify(dadosChamado)
+          });
+
+          const result = await response.json();
+
+          if(result.success){
+              msgEl.style.color = "lightgreen";
+              msgEl.textContent = result.message;
+              document.getElementById('ticketForm').reset();
+              // Opcional: Redirecionar para 'Meus Chamados'
+              // setTimeout(() => window.location.href = '/Chamado/MeusChamados', 2000);
+          } else {
+              msgEl.style.color = "red";
+              msgEl.textContent = result.message;
+          }
+
+      } catch (err) {
+          console.error(err);
+          msgEl.style.color = "red";
+          msgEl.textContent = "Erro ao comunicar com o servidor.";
+      }
+    });
+  </script>
+
+</body>
+</html>
